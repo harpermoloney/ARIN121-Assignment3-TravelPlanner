@@ -28,7 +28,16 @@ Select an activity using its number, its name, or a request in your own words. A
 
 ## Version history
 
-The original Assignment 2 prompt is preserved on main in the commit "Preserve Assignment 2 starting prompt". The menu, new activity, and documentation are developed on conversational-features. After testing and reviewing the pull request, the completed changes will be merged into main.
+The original Assignment 2 prompt remains available in the commit [Preserve Assignment 2 starting prompt](https://github.com/harpermoloney/ARIN121-Assignment3-TravelPlanner/commit/37f340514bc3c9cfcc94b3653182de4bdc5994e9). Changes are developed on conversational-features and reviewed through a pull request before being merged into main.
+
+## Testing
+
+Two fresh conversations were tested in Google AI Studio Playground using Gemini 4 Hydrogen, with the thinking level set to High and Grounding with Google Search enabled.
+
+- **Test 1: Select and complete the new activity.** A general travel request displayed the menu. After option 2 was selected, the planner compared Montreal and Quebec City using the trip details. It used follow-up concerns about uphill walking and rain to explain its recommendation, then confirmed Montreal when the traveller chose it and offered itinerary planning.
+- **Test 2: Switch activities.** The traveller began a Quebec City itinerary with an $800 CAD budget and no car. Before the itinerary was completed, a request in the traveller's own words switched to destination comparison. The planner retained the budget and transport requirements, asked for missing details, and applied those requirements in the comparison.
+
+Both tested behaviours worked as intended. No prompt revisions or repeated tests were needed after these tests. The assignment submission template contains the supporting screenshots and observations.
 
 ## Limitations
 
