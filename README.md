@@ -15,7 +15,7 @@ Menu and new activity
 The menu offers two activities:
 
 1. Create or update an itinerary. Provide a destination and trip duration, along with any budget, interests, or travel preferences.
-2. Help me choose between two destinations.** Name two destinations and explain your priorities. The planner compares them, asks about a remaining concern, and uses your answer to refine its recommendation. Confirm a destination to finish, or keep discussing concerns.
+2. Help me choose between two destinations. Name two destinations and explain your priorities. The planner compares them, asks about a remaining concern, and uses your answer to refine its recommendation. Confirm a destination to finish, or keep discussing concerns.
 
 Select an activity using its number, its name, or a request in your own words. A general request displays the menu. Ask for the menu again, switch activities, or say "stop" at any time. When switching, the planner carries forward relevant trip details and asks only for information it still needs.
 
